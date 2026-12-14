@@ -1,8 +1,8 @@
-RentLedger
+# RentLedger
 
 A Property Management System built with Python and FastAPI for managing residential rental properties, tenants and monthly rental payments.
 
-About the Project
+## About the Project
 
 This is a personal software development project aimed at simplifying the management of residential rental properties.
 
@@ -13,7 +13,7 @@ The main goal is to make it easier to keep track of tenants, record rental payme
 
 The application will also include WhatsApp integration to automate rental reminders and payment notifications.
 
-Features
+## Features
 
 The system is planned to include the following features:
 
@@ -25,18 +25,18 @@ The system is planned to include the following features:
 * Reports: Generate monthly and yearly rental income reports.
 * WhatsApp Notifications: Send automated payment reminders and payment confirmations.
 
-Technology Stack
+## Technology Stack
 
-Technology	Purpose
-Python	Backend programming language
-FastAPI	REST API development
-PostgreSQL	Relational database
-SQLAlchemy	Database ORM
-Alembic	Database migrations
-Pydantic	Data validation
-Pytest	Automated testing
+* Technology	Purpose
+* Python	Backend programming language
+* FastAPI	REST API development
+* PostgreSQL	Relational database
+* SQLAlchemy	Database ORM
+* Alembic	Database migrations
+* Pydantic	Data validation
+* Pytest	Automated testing
 
-Database Design
+## Database Design
 
 System uses PostgreSQL as its relational database.
 
@@ -108,7 +108,7 @@ Partial payments will also be supported, allowing multiple transactions to be re
 
 Outstanding balances will be calculated automatically based on the amount due and payments received.
 
-Project Status
+# Project Status
 
 Currently in development.
 
