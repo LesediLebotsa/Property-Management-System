@@ -47,7 +47,7 @@ The Entity Relationship Diagram (ERD) below illustrates the database structure a
 ### Entity Relationship Diagram
 The database currently consists of the following entities:
 
-![ERD](arch_diagrams/erd.png)
+![ERD](arch_diagrams/ERD.png)
 
 Getting Started
 
