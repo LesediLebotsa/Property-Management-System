@@ -36,6 +36,18 @@ Alembic	Database migrations
 Pydantic	Data validation
 Pytest	Automated testing
 
+Database Design
+
+System uses PostgreSQL as its relational database.
+
+The database is designed around the main components of the application, including properties, rental units, tenants, leases and payment records.
+
+The Entity Relationship Diagram (ERD) below illustrates the database structure and the relationships between the different entities.
+
+### Entity Relationship Diagram
+The database currently consists of the following entities:
+
+![ERD](arch_diagrams/erd.png)
 
 Getting Started
 

@@ -1,11 +1,12 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
-from core.config import settings
+from app.core.config import settings
 
 engine = create_engine(
     settings.DATABASE_URL,
-    echo=settings.DEBUG
+    echo=settings.DEBUG,
+    pool_pre_ping=True, # Helps handle stale DB connections
 )
 
 SessionLocal = sessionmaker(
